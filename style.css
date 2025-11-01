@@ -1,0 +1,81 @@
+:root {
+  --bg: #f7f7f7;
+  --bg2: #f1f1f1;
+  --fg: #222;
+  --muted: #666;
+  --pill: #f3f3f3;
+  --card: #ffffff;
+  --ground-line: #dddddd;
+  --ground-dash: #e6e6e6;
+  --cloud: #dcdcdc;
+}
+
+body.night {
+  --bg: #0e1222;
+  --bg2: #121831;
+  --fg: #e9ecff;
+  --muted: #a5b0ff;
+  --pill: #1c2242;
+  --card: #151b34;
+  --ground-line: #2a335f;
+  --ground-dash: #1e274c;
+  --cloud: #2b3669;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: var(--fg);
+  background: linear-gradient(180deg, var(--bg), var(--bg2));
+  display: grid;
+  place-items: center;
+  transition: background-color .4s ease, color .4s ease;
+}
+.wrap { width: min(680px, 95vw); }
+.card {
+  background: var(--card);
+  border-radius: 16px;
+  padding: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.12);
+  transition: background-color .4s ease;
+}
+h1 { margin: 12px 0 6px; font-size: 22px; }
+.muted { color: var(--muted); font-size: 12px; margin: 6px 0 10px; }
+kbd { background: #eee; border: 1px solid #ddd; border-radius: 6px; padding: 1px 6px; }
+
+#game {
+  width: 100%; height: auto; background: transparent;
+  border: 2px solid #e9e9e9; border-radius: 12px;
+  display: block; box-shadow: inset 0 -6px 0 rgba(0,0,0,.05);
+}
+
+.row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; justify-content: space-between; margin-top: 8px; }
+.pill { background: var(--pill); border-radius: 999px; padding: 6px 10px; font-size: 12px; }
+.btns { display: flex; gap: 10px; margin-top: 10px; flex-wrap: wrap; }
+button {
+  border: 0; border-radius: 10px; padding: 10px 14px; font-weight: 600;
+  background: #111; color: #fff; cursor: pointer;
+  box-shadow: 0 6px 14px rgba(0,0,0,.15);
+}
+button.secondary { background: #e9e9e9; color: #111; }
+
+.badge {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.badge span {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(0,0,0,.6);
+  color: #fff;
+  backdrop-filter: blur(4px);
+}
+body.night .badge span { background: rgba(200,210,255,.18); color: #e9ecff; }

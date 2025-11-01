@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rabbit Runner – Everything</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="wrap card">
+    <h1>🐇 Rabbit Runner</h1>
+    <p class="muted">
+      Jump: <kbd>Space</kbd>/<kbd>↑</kbd> • Duck: <kbd>↓</kbd> • Pause: <kbd>P</kbd> • Reset: <kbd>R</kbd> • Tap to jump
+    </p>
+
+    <canvas id="game" width="640" height="240" aria-label="Rabbit Runner Game"></canvas>
+
+    <div class="row">
+      <div class="pill">Score: <strong id="score">0</strong></div>
+      <div class="pill">High: <strong id="high">0</strong></div>
+      <div class="pill">Speed: <strong id="speed">1.0x</strong></div>
+      <div class="pill" id="phasePill">Day</div>
+    </div>
+
+    <div class="btns">
+      <button id="startBtn">Start</button>
+      <button id="pauseBtn" class="secondary">Pause</button>
+      <button id="resetBtn" class="secondary">Reset</button>
+      <button id="themeBtn" class="secondary">Toggle Day/Night</button>
+    </div>
+
+    <footer class="muted">Vanilla JS + Canvas • Sounds via WebAudio • Works offline</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
